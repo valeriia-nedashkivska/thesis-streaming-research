@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package benchmark;
+
+// Універсальне повідомлення, спільне для WS та gRPC.
+// Містить мінімально необхідні поля для обчислення RTT і навантаження.
+message BenchmarkMessage {
+  int64 seq        = 1;   // порядковий номер повідомлення в межах з'єднання
+  int64 client_ts  = 2;   // момент відправлення на клієнті (наносекунди Unix)
+  int64 server_ts  = 3;   // момент обробки на сервері (заповнюється сервером)
+  bytes payload    = 4;   // корисне навантаження (розмір контролюється сценарієм)
+}
+
+// Підтвердження або відповідь сервера.
+message BenchmarkAck {
+  int64 seq        = 1;
+  int64 client_ts  = 2;   // повертаємо як є, для обчислення RTT на клієнті
+  int64 server_ts  = 3;   // момент обробки на сервері
+  bytes payload    = 4;   // корисне навантаження відповіді (щоб b впливав на обидва напрями)
+}
+
+// Запит на server-streaming сценарій.
+message StreamRequest {
+  int32 count           = 1;  // скільки повідомлень повернути
+  int32 frequency_hz    = 2;  // частота генерації (Гц)
+  int32 payload_size    = 3;  // розмір payload у байтах
+}
+
+service BenchmarkService {
+  // Echo unary RPC: одне повідомлення -> одна відповідь.
+  rpc Echo (BenchmarkMessage) returns (BenchmarkAck);
+
+  // Server streaming RPC: один запит -> потік відповідей.
+  rpc ServerStream (StreamRequest) returns (stream BenchmarkAck);
+
+  // Bidirectional streaming RPC: двосторонній потік.
+  rpc BiStream (stream BenchmarkMessage) returns (stream BenchmarkAck);
+}

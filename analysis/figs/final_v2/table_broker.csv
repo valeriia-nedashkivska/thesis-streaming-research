@@ -1,0 +1,6 @@
+policy,budget_hit_rate_%,mean_p99_ms,median_p99_ms,max_p99_ms,mean_regret_ms,max_regret_ms
+websocket,80.0,119.68,57.21,370.42,12.31,86.84
+grpc,76.7,119.58,57.77,364.51,12.2,80.51
+webtransport,60.0,351.47,61.21,2592.66,244.09,2479.45
+broker,93.3,108.7,57.21,370.42,1.32,30.58
+oracle,93.3,107.37,57.21,364.51,0.0,0.0

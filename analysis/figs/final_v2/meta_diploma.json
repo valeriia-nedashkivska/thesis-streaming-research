@@ -1,0 +1,37 @@
+{
+  "methods": [
+    "grpc",
+    "websocket",
+    "webtransport"
+  ],
+  "profiles": [
+    "lan",
+    "lossy",
+    "regional"
+  ],
+  "cells": 30,
+  "l_star_ms": {
+    "lan": 10.0,
+    "regional": 100.0,
+    "lossy": 300.0
+  },
+  "profile_params": {
+    "lan": {
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "loss_pct": 0.0
+    },
+    "regional": {
+      "delay_ms": 20,
+      "jitter_ms": 5,
+      "loss_pct": 0.1
+    },
+    "lossy": {
+      "delay_ms": 40,
+      "jitter_ms": 10,
+      "loss_pct": 1.0
+    }
+  },
+  "min_reps": 5,
+  "max_reps": 5
+}

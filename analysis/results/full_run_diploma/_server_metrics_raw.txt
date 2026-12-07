@@ -1,0 +1,361 @@
+### port 9101
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 7.757823e+06
+python_gc_objects_collected_total{generation="1"} 708125.0
+python_gc_objects_collected_total{generation="2"} 10638.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 11720.0
+python_gc_collections_total{generation="1"} 1065.0
+python_gc_collections_total{generation="2"} 18.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="3",version="3.12.3"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 7.4156032e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 5.4894592e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79405632449e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 752.55
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 16.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1024.0
+# HELP benchmark_messages_total Total messages processed by the server
+# TYPE benchmark_messages_total counter
+benchmark_messages_total{method="grpc",rpc="echo"} 1.693514e+06
+benchmark_messages_total{method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_messages_total{method="grpc",rpc="bi_stream"} 1.216383e+06
+# HELP benchmark_messages_created Total messages processed by the server
+# TYPE benchmark_messages_created gauge
+benchmark_messages_created{method="grpc",rpc="echo"} 1.7940563326603732e+09
+benchmark_messages_created{method="grpc",rpc="server_stream"} 1.7940571596615486e+09
+benchmark_messages_created{method="grpc",rpc="bi_stream"} 1.7940576754734452e+09
+# HELP benchmark_payload_bytes_total Total payload bytes processed (без службових заголовків)
+# TYPE benchmark_payload_bytes_total counter
+benchmark_payload_bytes_total{method="grpc",rpc="echo"} 3.217859072e+09
+benchmark_payload_bytes_total{method="grpc",rpc="server_stream"} 2.7648e+08
+benchmark_payload_bytes_total{method="grpc",rpc="bi_stream"} 3.11394048e+08
+# HELP benchmark_payload_bytes_created Total payload bytes processed (без службових заголовків)
+# TYPE benchmark_payload_bytes_created gauge
+benchmark_payload_bytes_created{method="grpc",rpc="echo"} 1.7940563326603878e+09
+benchmark_payload_bytes_created{method="grpc",rpc="server_stream"} 1.794057159661559e+09
+benchmark_payload_bytes_created{method="grpc",rpc="bi_stream"} 1.794057675473454e+09
+# HELP benchmark_server_processing_seconds Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds histogram
+benchmark_server_processing_seconds_bucket{le="0.0001",method="grpc",rpc="echo"} 1.690243e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="grpc",rpc="echo"} 1.693511e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="grpc",rpc="echo"} 1.693511e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="grpc",rpc="echo"} 1.693511e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_count{method="grpc",rpc="echo"} 1.693514e+06
+benchmark_server_processing_seconds_sum{method="grpc",rpc="echo"} 18.477103143804698
+benchmark_server_processing_seconds_bucket{le="0.0001",method="grpc",rpc="server_stream"} 1.079999e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_count{method="grpc",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_sum{method="grpc",rpc="server_stream"} 2.330183619228592
+benchmark_server_processing_seconds_bucket{le="0.0001",method="grpc",rpc="bi_stream"} 1.216381e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_count{method="grpc",rpc="bi_stream"} 1.216383e+06
+benchmark_server_processing_seconds_sum{method="grpc",rpc="bi_stream"} 3.804692361513844
+# HELP benchmark_server_processing_seconds_created Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds_created gauge
+benchmark_server_processing_seconds_created{method="grpc",rpc="echo"} 1.794056332660318e+09
+benchmark_server_processing_seconds_created{method="grpc",rpc="server_stream"} 1.7940571596613898e+09
+benchmark_server_processing_seconds_created{method="grpc",rpc="bi_stream"} 1.7940576754733894e+09
+# HELP benchmark_active_streams_total Кількість стримінгових сесій (для відстеження open/close балансу)
+# TYPE benchmark_active_streams_total counter
+benchmark_active_streams_total{event="opened",method="grpc",rpc="server_stream"} 900.0
+benchmark_active_streams_total{event="closed",method="grpc",rpc="server_stream"} 900.0
+benchmark_active_streams_total{event="opened",method="grpc",rpc="bi_stream"} 900.0
+benchmark_active_streams_total{event="closed",method="grpc",rpc="bi_stream"} 900.0
+# HELP benchmark_active_streams_created Кількість стримінгових сесій (для відстеження open/close балансу)
+# TYPE benchmark_active_streams_created gauge
+benchmark_active_streams_created{event="opened",method="grpc",rpc="server_stream"} 1.7940571596613579e+09
+benchmark_active_streams_created{event="closed",method="grpc",rpc="server_stream"} 1.7940571727100432e+09
+benchmark_active_streams_created{event="opened",method="grpc",rpc="bi_stream"} 1.7940576754732664e+09
+benchmark_active_streams_created{event="closed",method="grpc",rpc="bi_stream"} 1.7940576899928894e+09
+# HELP benchmark_process_cpu_percent Process CPU percent (cgroup-aware)
+# TYPE benchmark_process_cpu_percent gauge
+benchmark_process_cpu_percent{method="grpc"} 0.0
+# HELP benchmark_process_memory_bytes Process RSS memory
+# TYPE benchmark_process_memory_bytes gauge
+benchmark_process_memory_bytes{method="grpc"} 5.533696e+07
+# HELP benchmark_process_threads Process thread count
+# TYPE benchmark_process_threads gauge
+benchmark_process_threads{method="grpc"} 9.0
+### port 9102
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 3661.0
+python_gc_objects_collected_total{generation="1"} 31474.0
+python_gc_objects_collected_total{generation="2"} 19731.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 660.0
+python_gc_collections_total{generation="1"} 60.0
+python_gc_collections_total{generation="2"} 5.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="3",version="3.12.3"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.47328768e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 5.3702656e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79405632449e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 451.84000000000003
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 10.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1024.0
+# HELP benchmark_messages_total Total messages processed by the server
+# TYPE benchmark_messages_total counter
+benchmark_messages_total{method="websocket",rpc="echo"} 2.454912e+06
+benchmark_messages_total{method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_messages_total{method="websocket",rpc="bi_stream"} 1.209023e+06
+# HELP benchmark_messages_created Total messages processed by the server
+# TYPE benchmark_messages_created gauge
+benchmark_messages_created{method="websocket",rpc="echo"} 1.794056423546776e+09
+benchmark_messages_created{method="websocket",rpc="server_stream"} 1.7940572434652288e+09
+benchmark_messages_created{method="websocket",rpc="bi_stream"} 1.794057756747528e+09
+# HELP benchmark_payload_bytes_total Total payload bytes processed
+# TYPE benchmark_payload_bytes_total counter
+benchmark_payload_bytes_total{method="websocket",rpc="echo"} 3.901219776e+09
+benchmark_payload_bytes_total{method="websocket",rpc="server_stream"} 2.7648e+08
+benchmark_payload_bytes_total{method="websocket",rpc="bi_stream"} 3.09509888e+08
+# HELP benchmark_payload_bytes_created Total payload bytes processed
+# TYPE benchmark_payload_bytes_created gauge
+benchmark_payload_bytes_created{method="websocket",rpc="echo"} 1.794056423546806e+09
+benchmark_payload_bytes_created{method="websocket",rpc="server_stream"} 1.794057243465239e+09
+benchmark_payload_bytes_created{method="websocket",rpc="bi_stream"} 1.7940577567475376e+09
+# HELP benchmark_server_processing_seconds Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds histogram
+benchmark_server_processing_seconds_bucket{le="0.0001",method="websocket",rpc="echo"} 2.343511e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="websocket",rpc="echo"} 2.45488e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="websocket",rpc="echo"} 2.4549e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="websocket",rpc="echo"} 2.454911e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_count{method="websocket",rpc="echo"} 2.454912e+06
+benchmark_server_processing_seconds_sum{method="websocket",rpc="echo"} 106.17392254776405
+benchmark_server_processing_seconds_bucket{le="0.0001",method="websocket",rpc="server_stream"} 1.079766e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="websocket",rpc="server_stream"} 1.079979e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="websocket",rpc="server_stream"} 1.079994e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="websocket",rpc="server_stream"} 1.079999e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_count{method="websocket",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_sum{method="websocket",rpc="server_stream"} 37.35109497005669
+benchmark_server_processing_seconds_bucket{le="0.0001",method="websocket",rpc="bi_stream"} 1.208478e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="websocket",rpc="bi_stream"} 1.209005e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="websocket",rpc="bi_stream"} 1.209021e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_count{method="websocket",rpc="bi_stream"} 1.209023e+06
+benchmark_server_processing_seconds_sum{method="websocket",rpc="bi_stream"} 48.622408116568295
+# HELP benchmark_server_processing_seconds_created Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds_created gauge
+benchmark_server_processing_seconds_created{method="websocket",rpc="echo"} 1.7940564235466123e+09
+benchmark_server_processing_seconds_created{method="websocket",rpc="server_stream"} 1.7940572434651098e+09
+benchmark_server_processing_seconds_created{method="websocket",rpc="bi_stream"} 1.7940577567473981e+09
+# HELP benchmark_active_streams_total Кількість стримінгових сесій
+# TYPE benchmark_active_streams_total counter
+benchmark_active_streams_total{event="opened",method="websocket",rpc="server_stream"} 900.0
+benchmark_active_streams_total{event="closed",method="websocket",rpc="server_stream"} 900.0
+benchmark_active_streams_total{event="opened",method="websocket",rpc="bi_stream"} 900.0
+benchmark_active_streams_total{event="closed",method="websocket",rpc="bi_stream"} 900.0
+# HELP benchmark_active_streams_created Кількість стримінгових сесій
+# TYPE benchmark_active_streams_created gauge
+benchmark_active_streams_created{event="opened",method="websocket",rpc="server_stream"} 1.7940572434647326e+09
+benchmark_active_streams_created{event="closed",method="websocket",rpc="server_stream"} 1.7940572564323306e+09
+benchmark_active_streams_created{event="opened",method="websocket",rpc="bi_stream"} 1.7940577567470007e+09
+benchmark_active_streams_created{event="closed",method="websocket",rpc="bi_stream"} 1.7940577730789638e+09
+# HELP benchmark_process_cpu_percent Process CPU percent (cgroup-aware)
+# TYPE benchmark_process_cpu_percent gauge
+benchmark_process_cpu_percent{method="websocket"} 0.0
+# HELP benchmark_process_memory_bytes Process RSS memory
+# TYPE benchmark_process_memory_bytes gauge
+benchmark_process_memory_bytes{method="websocket"} 5.4001664e+07
+# HELP benchmark_process_threads Process thread count
+# TYPE benchmark_process_threads gauge
+benchmark_process_threads{method="websocket"} 2.0
+### port 9103
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 8932.0
+python_gc_objects_collected_total{generation="1"} 316630.0
+python_gc_objects_collected_total{generation="2"} 1.2491e+06
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 3125.0
+python_gc_collections_total{generation="1"} 284.0
+python_gc_collections_total{generation="2"} 25.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="3",version="3.12.3"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.538496e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 7.4084352e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79405632449e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 1031.51
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 10.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1024.0
+# HELP benchmark_messages_total Total messages processed by the server
+# TYPE benchmark_messages_total counter
+benchmark_messages_total{method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_messages_total{method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_messages_total{method="webtransport",rpc="bi_stream"} 1.192869e+06
+# HELP benchmark_messages_created Total messages processed by the server
+# TYPE benchmark_messages_created gauge
+benchmark_messages_created{method="webtransport",rpc="echo"} 1.7940565146674836e+09
+benchmark_messages_created{method="webtransport",rpc="server_stream"} 1.7940573281688013e+09
+benchmark_messages_created{method="webtransport",rpc="bi_stream"} 1.7940578472345533e+09
+# HELP benchmark_payload_bytes_total Total payload bytes processed
+# TYPE benchmark_payload_bytes_total counter
+benchmark_payload_bytes_total{method="webtransport",rpc="echo"} 1.159633344e+09
+benchmark_payload_bytes_total{method="webtransport",rpc="server_stream"} 2.7648e+08
+benchmark_payload_bytes_total{method="webtransport",rpc="bi_stream"} 3.05374464e+08
+# HELP benchmark_payload_bytes_created Total payload bytes processed
+# TYPE benchmark_payload_bytes_created gauge
+benchmark_payload_bytes_created{method="webtransport",rpc="echo"} 1.7940565146674943e+09
+benchmark_payload_bytes_created{method="webtransport",rpc="server_stream"} 1.7940573281688132e+09
+benchmark_payload_bytes_created{method="webtransport",rpc="bi_stream"} 1.7940578472345626e+09
+# HELP benchmark_server_processing_seconds Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds histogram
+benchmark_server_processing_seconds_bucket{le="0.0001",method="webtransport",rpc="echo"} 1.214295e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="webtransport",rpc="echo"} 1.214327e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="webtransport",rpc="echo"} 1.214327e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_count{method="webtransport",rpc="echo"} 1.214328e+06
+benchmark_server_processing_seconds_sum{method="webtransport",rpc="echo"} 14.061317918905274
+benchmark_server_processing_seconds_bucket{le="0.0001",method="webtransport",rpc="server_stream"} 1.079918e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="webtransport",rpc="server_stream"} 1.079995e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="webtransport",rpc="server_stream"} 1.079997e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_count{method="webtransport",rpc="server_stream"} 1.08e+06
+benchmark_server_processing_seconds_sum{method="webtransport",rpc="server_stream"} 10.390111882687279
+benchmark_server_processing_seconds_bucket{le="0.0001",method="webtransport",rpc="bi_stream"} 1.192643e+06
+benchmark_server_processing_seconds_bucket{le="0.0005",method="webtransport",rpc="bi_stream"} 1.192834e+06
+benchmark_server_processing_seconds_bucket{le="0.001",method="webtransport",rpc="bi_stream"} 1.19285e+06
+benchmark_server_processing_seconds_bucket{le="0.005",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="0.01",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="0.05",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="0.1",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="0.5",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="1.0",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_bucket{le="+Inf",method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_count{method="webtransport",rpc="bi_stream"} 1.192869e+06
+benchmark_server_processing_seconds_sum{method="webtransport",rpc="bi_stream"} 11.70998385228313
+# HELP benchmark_server_processing_seconds_created Час обробки одного повідомлення на сервері
+# TYPE benchmark_server_processing_seconds_created gauge
+benchmark_server_processing_seconds_created{method="webtransport",rpc="echo"} 1.794056514667397e+09
+benchmark_server_processing_seconds_created{method="webtransport",rpc="server_stream"} 1.7940573281686454e+09
+benchmark_server_processing_seconds_created{method="webtransport",rpc="bi_stream"} 1.794057847234484e+09
+# HELP benchmark_active_streams_total Кількість стримінгових сесій
+# TYPE benchmark_active_streams_total counter
+benchmark_active_streams_total{event="opened",method="webtransport",rpc="echo"} 2850.0
+benchmark_active_streams_total{event="opened",method="webtransport",rpc="server_stream"} 900.0
+benchmark_active_streams_total{event="opened",method="webtransport",rpc="bidirectional"} 900.0
+# HELP benchmark_active_streams_created Кількість стримінгових сесій
+# TYPE benchmark_active_streams_created gauge
+benchmark_active_streams_created{event="opened",method="webtransport",rpc="echo"} 1.794056514666778e+09
+benchmark_active_streams_created{event="opened",method="webtransport",rpc="server_stream"} 1.7940573281679938e+09
+benchmark_active_streams_created{event="opened",method="webtransport",rpc="bidirectional"} 1.7940578472338967e+09
+# HELP benchmark_process_cpu_percent Process CPU percent (cgroup-aware)
+# TYPE benchmark_process_cpu_percent gauge
+benchmark_process_cpu_percent{method="webtransport"} 0.0
+# HELP benchmark_process_memory_bytes Process RSS memory
+# TYPE benchmark_process_memory_bytes gauge
+benchmark_process_memory_bytes{method="webtransport"} 7.4420224e+07
+# HELP benchmark_process_threads Process thread count
+# TYPE benchmark_process_threads gauge
+benchmark_process_threads{method="webtransport"} 2.0

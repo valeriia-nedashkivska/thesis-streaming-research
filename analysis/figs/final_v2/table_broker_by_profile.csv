@@ -1,0 +1,16 @@
+profile,policy,cells,budget_hit_rate_%,mean_p99_ms,median_p99_ms
+lan,websocket,10,100.0,1.36,0.79
+lan,grpc,10,90.0,3.95,1.71
+lan,webtransport,10,50.0,80.34,10.54
+lan,broker,10,100.0,1.36,0.79
+lan,oracle,10,100.0,1.35,0.77
+regional,websocket,10,100.0,54.61,57.21
+regional,grpc,10,100.0,56.33,57.77
+regional,webtransport,10,70.0,362.9,58.29
+regional,broker,10,100.0,53.78,57.21
+regional,oracle,10,100.0,53.69,57.21
+lossy,websocket,10,40.0,303.07,364.31
+lossy,grpc,10,40.0,298.45,346.06
+lossy,webtransport,10,60.0,611.15,289.53
+lossy,broker,10,80.0,270.94,284.29
+lossy,oracle,10,80.0,267.07,284.29

@@ -1,0 +1,20 @@
+L* = {'lan': 10.0, 'regional': 100.0, 'lossy': 300.0} ms
+LOO accuracy = 0.833
+switch rate vs websocket = 5/30
+
+|--- cur_p99 <= 364.31
+|   |--- scenario_code <= 1.50
+|   |   |--- class: websocket
+|   |--- scenario_code >  1.50
+|   |   |--- cur_p99 <= 68.00
+|   |   |   |--- d_ms <= 10.00
+|   |   |   |   |--- class: websocket
+|   |   |   |--- d_ms >  10.00
+|   |   |   |   |--- class: webtransport
+|   |   |--- cur_p99 >  68.00
+|   |   |   |--- class: websocket
+|--- cur_p99 >  364.31
+|   |--- b <= 2176.00
+|   |   |--- class: webtransport
+|   |--- b >  2176.00
+|   |   |--- class: websocket

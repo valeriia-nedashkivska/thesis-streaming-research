@@ -1,0 +1,4 @@
+,E_S_ms,sigma_log,mu_per_channel
+websocket,0.0432,0.289,23121.6
+grpc,0.0109,0.252,91654.7
+webtransport,0.0116,1.151,86359.5
